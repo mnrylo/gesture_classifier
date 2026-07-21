@@ -1,0 +1,8 @@
+{
+ "dataset_filename": "dados_anotados.csv",
+ "experiment_name": "LSTM - 301125",
+  "runs":[
+ "lstm_conf_75_128_256_015.json"
+
+  ]
+}

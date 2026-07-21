@@ -1,0 +1,47 @@
+{
+  "mlflow": {
+    "experiment_name": "Experiment - 010426"
+  },
+  "io": {
+    "input_path": "data",
+    "filename": "dados_anotados.csv",
+    "output_path": "output"
+  },
+  "processor_class": "src.preprocessing.preprocessing.GesturePreprocessor",
+  "processor_params": {
+    "target_length": 75,
+    "features": ["acc_x", "acc_y", "acc_z", "gyr_x", "gyr_y", "gyr_z"],
+    "overlap": 0.5,
+    "apply_filter": false
+  },
+  "filter": {
+    "execute": false,
+    "params": {
+      "filter_type": "lowpass",
+      "order": 3,
+      "cutoff": 25,
+      "fs": 100.0
+    }
+  },
+  "normalizer": {
+    "execute": false,
+    "mode": "acc8g"
+  },
+  "model": {
+    "class_name": "LSTMClassifier",
+    "module": "src.model.lstm_model",
+    "frame_length": 75,
+    "lstm_units": 64,
+    "filters": 128,
+    "dropout": 0.15
+  },
+  "training_params": {
+    "validation_size": 0.15,
+    "test_size": 0.15,
+    "seed": 42,
+    "epochs": 50,
+    "batch_size": 64,
+    "early_stop": true,
+    "patience": 10
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "dataset_filename": "dados_anotados.csv",
+ "experiment_name": "LSTM - 011025",
+  "runs":[
+    "lstm_conf_100_64_64_015.json",
+ "lstm_conf_100_256_32_015.json",
+ "lstm_conf_75_32_128_015.json",
+
+ "lstm_conf_100_32_32_015.json",
+ "lstm_conf_75_256_128_015.json",
+ "lstm_conf_100_64_128_015.json",
+ "lstm_conf_100_256_64_015.json",
+ "lstm_conf_75_128_128_015.json",
+ "lstm_conf_75_32_32_015.json",
+ "lstm_conf_75_256_32_015.json",
+ "lstm_conf_75_64_32_015.json",
+ "lstm_conf_100_32_128_015.json",
+ "lstm_conf_100_128_128_015.json",
+
+ "lstm_conf_75_32_64_015.json",
+
+ "lstm_conf_100_128_64_015.json",
+ "lstm_conf_75_64_128_015.json",
+
+ "lstm_conf_100_64_32_015.json",
+ "lstm_conf_75_256_64_015.json",
+ "lstm_conf_100_256_128_015.json",
+ "lstm_conf_75_64_64_015.json",
+ "lstm_conf_75_128_64_015.json",
+
+ "lstm_conf_100_128_32_015.json",
+
+ "lstm_conf_100_32_64_015.json",
+ "lstm_conf_75_128_32_015.json"
+
+
+  ]
+}

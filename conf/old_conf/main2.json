@@ -1,0 +1,7 @@
+{
+   "dataset_filename": "dados_anotados.csv",
+   "experiment_name": "Moccia - 011025",
+  "runs":[
+    "config.json"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "feature_sets": {
+    "acc_only": ["acc_x", "acc_y", "acc_z"],
+    "acc_gyro": ["acc_x", "acc_y", "acc_z", "gyr_x", "gyr_y", "gyr_z"]
+  },
+  "parameters": {
+    "frame_length": [50, 75, 100],
+    "overlap": [0, 0.25, 0.5],
+    "features_preset": ["acc_only", "acc_gyro"],
+    "lstm_units": [64, 128],
+    "filters": [128],
+    "dropout": [0.15, 0.3],
+    "batch_size": [64],
+    "seed":[42,13,77,95]
+  },
+  "mapping": {
+    "frame_length": [
+      "processor_params.target_length",
+      "model.frame_length"
+    ],
+    "overlap": [
+      "processor_params.overlap"
+    ],
+    "features_preset": [
+      "processor_params.features"
+    ],
+    "lstm_units": [
+      "model.lstm_units"
+    ],
+    "filters": [
+      "model.filters"
+    ],
+    "dropout": [
+      "model.dropout"
+    ],
+    "batch_size": [
+      "training_params.batch_size"
+    ],
+    "seed": ["training_params.seed"]
+  }
+}

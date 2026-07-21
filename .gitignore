@@ -1,0 +1,58 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+.~lock.*#
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Experiment tracking and generated results
+mlruns/
+output/
+export_experiments/
+TimeseriesPlot/
+viewer/
+
+# Generated outputs inside research experiment folders
+experiments/**/results/
+experiments/**/synthetic_results/
+experiments/**/visualizations/
+
+# Local datasets (keep the documentation file)
+data/*
+!data/README.md
+
+# Trained models, weights, serialized records, and generated reports
+*.keras
+*.h5
+*.tflite
+*.pkl
+processed_output_*.csv
+runs_*.csv
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/

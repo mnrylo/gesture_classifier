@@ -1,0 +1,6 @@
+{
+  "experiment_name": "gesture_lstm_search_20260331",
+  "base_config": "conf/base_lstm.json",
+  "sweep_config": "conf/sweep/lstm_grid.json"
+
+}

@@ -1,0 +1,7 @@
+{
+ "dataset_filename": "dados_anotados.csv",
+ "experiment_name": "LSTM -Overlapping - 310326",
+  "runs":[
+ "lstm_conf_75_64_128_015.json"
+  ]
+}

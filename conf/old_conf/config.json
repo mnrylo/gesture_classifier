@@ -1,0 +1,96 @@
+{
+  "mlflow": {
+    "experiment_name": "LSTM - V1"
+  },
+  "io": {
+    "input_path": "data",
+    "filename": "dados_anotados.csv",
+    "output_path": "output"
+
+  },
+  "data_path": "./data/dados_anotados.csv",
+  "processor_class": "src.preprocessing.preprocessing.GesturePreprocessor",
+  "processor_params": {
+    "target_length": 75,
+    "features": ["acc_x", "acc_y", "acc_z", "gyr_x", "gyr_y", "gyr_z"],
+    "overlap": 0.0,
+    "apply_filter": false
+  },
+  "filter": {
+    "execute": false,
+    "params" : {
+      "filter_type": "lowpass",
+      "order": 3,
+      "cutoff": 25,
+      "fs": 100.0
+    }
+  },
+  "normalizer": {
+    "execute": false,
+    "mode": "acc8g"
+  },
+  "model": {
+
+  "class_name": "LSTMClassifier",
+  "module": "src.model.lstm_model",
+  "frame_length": 75,
+  "lstm_units": 256,
+    "filters": 128,
+  "dropout": 0.20
+},
+  "training_params": {
+    "validation_size": 0.20,
+    "test_size": 0.20,
+    "seed": 42,
+    "epochs": 100,
+    "batch_size": 128,
+    "early_stop": true,
+    "patience": 10
+  },
+
+"drop_samples": [
+  "f06398d607ea04f83bf30cbec8a83719",
+"be946dddcab7fe23442c541e0029c676",
+"d2d8d546691326f68b173d73210b9750",
+"51fe9e40545448cc2a769321e513a308",
+"c072d006ca6866bcf45dbf8f763649f4",
+"55f272a732891e016ce4ca0b18c92537",
+"c057206f95de15d9858d30d3673e038e",
+"db60e8dfb83a5f2472cff39d2f8e2837",
+"262190ae607aa596d2174d945f5183b2",
+"cd3fc4513814d9f63a37fd5526ab1fb6",
+"f071067993b90db5042e96c9a1c17609",
+"ed8dcab9c26560fbcd2cde7e41766863",
+"bf345ac05206b2d9cf89b1db24cfe06e",
+"e009c2c212106efc9429ee0a522692bf",
+"c4375dc5d793a8782bdc3cbcd3976de4",
+"156b16d09923ca6eae9f7bcaf404ad67",
+"5865248d0a21070b78eb1a15766ce828",
+"50e2cefded5135e7219972f645d020a3",
+"fd4b1ae86d1fcc8bdb5e78729f1285b1",
+"f31cb12b0ccc42f546d918148cec8a09",
+"0e5ddd34a52fd8b6cbded3ec24d65b50",
+"dc6e2b120012b08051f87487a967319f",
+"6e06bc743c55be493900618761f352f8",
+"9892576225fc631e9c60bab05a96e55c",
+"a1012e9528838fa75f3eb7b6565220d4",
+"aef2cf621035eea298e8475b4061e04f",
+"dbc1e9924a200bd0807cc6a92edf922f",
+"aa17aec12e25865523021c8d78e7646a",
+"690115396daa463532f8ff6f624cf9e2",
+"483c3695a5686be025015490090f3029",
+"004967c6027c24500fe111127324fbaa",
+"7d4295c7d8d7babdafeac098be9db965",
+"01a695eab7981f5b3947557c7a2dd5fa",
+"2ec8c25596cbbc7c637cba8e8c0d202b",
+"bba16b1b24958345e3b6145eed5497f8",
+"fdafab84bc656b830f31ad3de5d9d09c",
+"44b3221a6144b2db1a4faa4f14347db9",
+"f7873697f99e600ecfa288ba3951f737",
+"a243369f38fa2e000c8824c4b4cb0806",
+"e954062ef7ca851fea410a635f477029",
+"ba85217f3ab7926fdc1737d35636e707",
+"e73cd830414cad6dbf6b72b93669d451"
+]
+
+}
